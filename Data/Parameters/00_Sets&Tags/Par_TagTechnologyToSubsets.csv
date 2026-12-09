@@ -429,6 +429,7 @@ P_CSP,PhaseInSet,1,,Binary,not relevant,08.09.2023,Konstantin Loffler <kl@wip.tu
 P_CSP,PowerSupply,1,,Binary,not relevant,03.12.2024,Konstantin Loffler <kl@wip.tu-berlin.de>
 P_CSP,Renewables,1,,Binary,not relevant,16.01.2025,Nikita Moskalenko <nim@wip.tu-berlin.de>
 P_CSP,Solar,1,,Binary,not relevant,08.09.2023,Konstantin Loffler <kl@wip.tu-berlin.de>
+P_CSP,SolarPower,1,,Binary,"Solar technologies of the PowerSupply subset (solar power without solar thermal heat), for the NECP capacity plans",27.04.2026,Nikita Moskalenko <nim@wip.tu-berlin.de>
 P_Gas_CCGT,EmergingTechnologies,1,,Binary,not relevant,08.09.2023,Konstantin Loffler <kl@wip.tu-berlin.de>
 P_Gas_CCGT,FossilPower,1,,Binary,not relevant,03.12.2024,Konstantin Loffler <kl@wip.tu-berlin.de>
 P_Gas_CCGT,PhaseOutSet,1,,Binary,not relevant,02.09.2026,Nikita Moskalenko <nim@wip.tu-berlin.de>
@@ -481,6 +482,7 @@ P_PV_Rooftop_Commercial,PowerSupply,1,,Binary,not relevant,03.12.2024,Konstantin
 P_PV_Rooftop_Commercial,PV_Decentral,1,,Binary,not relevant,03.07.2026,Nikita Moskalenko <nim@wip.tu-berlin.de>
 P_PV_Rooftop_Commercial,Renewables,1,,Binary,not relevant,08.09.2023,Konstantin Loffler <kl@wip.tu-berlin.de>
 P_PV_Rooftop_Commercial,Solar,1,,Binary,not relevant,08.09.2023,Konstantin Loffler <kl@wip.tu-berlin.de>
+P_PV_Rooftop_Commercial,SolarPower,1,,Binary,"Solar technologies of the PowerSupply subset (solar power without solar thermal heat), for the NECP capacity plans",27.04.2026,Nikita Moskalenko <nim@wip.tu-berlin.de>
 P_PV_Rooftop_Residential,EmergingTechnologies,1,,Binary,not relevant,08.09.2023,Konstantin Loffler <kl@wip.tu-berlin.de>
 P_PV_Rooftop_Residential,Households,1,,Binary,not relevant,03.12.2024,Konstantin Loffler <kl@wip.tu-berlin.de>
 P_PV_Rooftop_Residential,PhaseInSet,1,,Binary,not relevant,08.09.2023,Konstantin Loffler <kl@wip.tu-berlin.de>
@@ -488,18 +490,21 @@ P_PV_Rooftop_Residential,PowerSupply,1,,Binary,not relevant,08.09.2023,Konstanti
 P_PV_Rooftop_Residential,PV_Decentral,1,,Binary,not relevant,03.07.2026,Nikita Moskalenko <nim@wip.tu-berlin.de>
 P_PV_Rooftop_Residential,Renewables,1,,Binary,not relevant,08.09.2023,Konstantin Loffler <kl@wip.tu-berlin.de>
 P_PV_Rooftop_Residential,Solar,1,,Binary,not relevant,08.09.2023,Konstantin Loffler <kl@wip.tu-berlin.de>
+P_PV_Rooftop_Residential,SolarPower,1,,Binary,"Solar technologies of the PowerSupply subset (solar power without solar thermal heat), for the NECP capacity plans",27.04.2026,Nikita Moskalenko <nim@wip.tu-berlin.de>
 P_PV_Utility_Avg,EmergingTechnologies,1,,Binary,not relevant,03.12.2024,Konstantin Loffler <kl@wip.tu-berlin.de>
 P_PV_Utility_Avg,PhaseInSet,1,,Binary,not relevant,08.09.2023,Konstantin Loffler <kl@wip.tu-berlin.de>
 P_PV_Utility_Avg,PowerSupply,1,,Binary,not relevant,08.09.2023,Konstantin Loffler <kl@wip.tu-berlin.de>
 P_PV_Utility_Avg,PV_Central,1,,Binary,not relevant,03.07.2026,Nikita Moskalenko <nim@wip.tu-berlin.de>
 P_PV_Utility_Avg,Renewables,1,,Binary,not relevant,08.09.2023,Konstantin Loffler <kl@wip.tu-berlin.de>
 P_PV_Utility_Avg,Solar,1,,Binary,not relevant,08.09.2023,Konstantin Loffler <kl@wip.tu-berlin.de>
+P_PV_Utility_Avg,SolarPower,1,,Binary,"Solar technologies of the PowerSupply subset (solar power without solar thermal heat), for the NECP capacity plans",27.04.2026,Nikita Moskalenko <nim@wip.tu-berlin.de>
 P_PV_Utility_Inf,EmergingTechnologies,1,,Binary,not relevant,03.12.2024,Konstantin Loffler <kl@wip.tu-berlin.de>
 P_PV_Utility_Inf,PhaseInSet,1,,Binary,not relevant,08.09.2023,Konstantin Loffler <kl@wip.tu-berlin.de>
 P_PV_Utility_Inf,PowerSupply,1,,Binary,not relevant,08.09.2023,Konstantin Loffler <kl@wip.tu-berlin.de>
 P_PV_Utility_Inf,PV_Central,1,,Binary,not relevant,03.07.2026,Nikita Moskalenko <nim@wip.tu-berlin.de>
 P_PV_Utility_Inf,Renewables,1,,Binary,not relevant,08.09.2023,Konstantin Loffler <kl@wip.tu-berlin.de>
 P_PV_Utility_Inf,Solar,1,,Binary,not relevant,08.09.2023,Konstantin Loffler <kl@wip.tu-berlin.de>
+P_PV_Utility_Inf,SolarPower,1,,Binary,"Solar technologies of the PowerSupply subset (solar power without solar thermal heat), for the NECP capacity plans",27.04.2026,Nikita Moskalenko <nim@wip.tu-berlin.de>
 P_PV_Utility_Opt,EmergingTechnologies,1,,Binary,not relevant,03.12.2024,Konstantin Loffler <kl@wip.tu-berlin.de>
 P_PV_Utility_Opt,PhaseInSet,1,,Binary,not relevant,08.09.2023,Konstantin Loffler <kl@wip.tu-berlin.de>
 P_PV_Utility_Opt,PowerSupply,1,,Binary,not relevant,08.09.2023,Konstantin Loffler <kl@wip.tu-berlin.de>
@@ -507,6 +512,7 @@ P_PV_Utility_Opt,PV_Central,1,,Binary,not relevant,03.07.2026,Nikita Moskalenko 
 P_PV_Utility_Opt,PV_Opt_Tracking,1,,Binary,not relevant,24.10.2026,Konstantin Loffler <kl@wip.tu-berlin.de>
 P_PV_Utility_Opt,Renewables,1,,Binary,not relevant,08.09.2023,Konstantin Loffler <kl@wip.tu-berlin.de>
 P_PV_Utility_Opt,Solar,1,,Binary,not relevant,08.09.2023,Konstantin Loffler <kl@wip.tu-berlin.de>
+P_PV_Utility_Opt,SolarPower,1,,Binary,"Solar technologies of the PowerSupply subset (solar power without solar thermal heat), for the NECP capacity plans",27.04.2026,Nikita Moskalenko <nim@wip.tu-berlin.de>
 P_PV_Utility_Tracking,EmergingTechnologies,1,,Binary,not relevant,03.12.2024,Konstantin Loffler <kl@wip.tu-berlin.de>
 P_PV_Utility_Tracking,PhaseInSet,1,,Binary,not relevant,08.09.2023,Konstantin Loffler <kl@wip.tu-berlin.de>
 P_PV_Utility_Tracking,PowerSupply,1,,Binary,not relevant,08.09.2023,Konstantin Loffler <kl@wip.tu-berlin.de>
@@ -514,6 +520,7 @@ P_PV_Utility_Tracking,PV_Central,1,,Binary,not relevant,03.07.2026,Nikita Moskal
 P_PV_Utility_Tracking,PV_Opt_Tracking,1,,Binary,not relevant,24.10.2026,Konstantin Loffler <kl@wip.tu-berlin.de>
 P_PV_Utility_Tracking,Renewables,1,,Binary,not relevant,08.09.2023,Konstantin Loffler <kl@wip.tu-berlin.de>
 P_PV_Utility_Tracking,Solar,1,,Binary,not relevant,08.09.2023,Konstantin Loffler <kl@wip.tu-berlin.de>
+P_PV_Utility_Tracking,SolarPower,1,,Binary,"Solar technologies of the PowerSupply subset (solar power without solar thermal heat), for the NECP capacity plans",27.04.2026,Nikita Moskalenko <nim@wip.tu-berlin.de>
 P_Wind_Offshore_Deep,EmergingTechnologies,1,,Binary,not relevant,08.09.2023,Konstantin Loffler <kl@wip.tu-berlin.de>
 P_Wind_Offshore_Deep,Offshore,1,,Binary,not relevant,07.05.2026,Nikita Moskalenko <nim@wip.tu-berlin.de>
 P_Wind_Offshore_Deep,PhaseInSet,1,,Binary,not relevant,08.09.2023,Konstantin Loffler <kl@wip.tu-berlin.de>

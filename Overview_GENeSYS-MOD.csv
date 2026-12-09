@@ -69,3 +69,12 @@ Par_CapitalCostStorage,Capital Cost of storages per energy content.,M€/PJ
 Par_ResidualStorageCapacity,Residual Storage Capacity.,PJ
 Par_AnnualExogenousEmission,Amount of external Emissions for a year in a certain region.,Megatonnes
 Par_StorageLevelStart,Defines the level of storage at the beginning of a year.,PJ
+Par_TotalAnnualMaxProduction,Maximum annual production of a fuel by a technology in a region. No value means no limit.,PJ
+Par_TotalAnnualMinProduction,Minimum annual production of a fuel by a technology in a region.,PJ
+Par_MaxProductionShareOfDemand,"Maximum annual production of a fuel by a technology, as a share of the region's demand for that fuel (Par_SpecifiedAnnualDemand). No value means no limit.",Fraction
+Par_CurtailmentCostFactor,Cost per unit of curtailed energy. The model uses 0.1 where no value is given.,M€/PJ
+Par_PeakingMarginAdd,"Region-specific addition to the peaking capacity margin, applied from the peaking start year.",Fraction
+Par_StorageMinDuration,"Minimum duration of a storage: its energy capacity must hold at least this many hours of its charging capacity. No value means no limit.",h
+Par_StorageMaxDuration,"Maximum duration of a storage: its energy capacity may hold at most this many hours of its charging capacity. No value means no limit.",h
+Par_TradeCapConvergenceYear,"Year from which the trade capacity from Region to Region2 must equal the capacity from Region2 to Region. Give one direction per pair. No value means never.",Year
+Par_CapacityLockExemption,"Technologies of a region exempt from the historic capacity lock (model switch historic_capacity_lock_year), which otherwise allows no new PowerSupply capacity in the lock year unless a minimum capacity is set.",Binary
