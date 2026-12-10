@@ -2462,6 +2462,38 @@ PL,PSNG_Road_PHEV,2030,0,,GW,Calibrated from model run - Assumption,17.02.2025,K
 PL,PSNG_Road_PHEV,2035,0,,GW,Calibrated from model run - Assumption,17.02.2025,Konstantin Loffler <kl@wip.tu-berlin.de>
 PL,PSNG_Road_PHEV,2040,0,,GW,Calibrated from model run - Assumption,17.02.2025,Konstantin Loffler <kl@wip.tu-berlin.de>
 PL,PSNG_Road_PHEV,2045,0,,GW,Calibrated from model run - Assumption,17.02.2025,Konstantin Loffler <kl@wip.tu-berlin.de>
+PT,CHP_Coal_Hardcoal,2025,0,,GW,PT coal phase-out (country case study CS9); Man0EUvRE; moved from projects/genesysmod_scenariodata_man0euvre.gms (GAMS v4.1.0),22.09.2026,Nikita Moskalenko <nim@wip.tu-berlin.de>
+PT,CHP_Coal_Hardcoal,2030,0,,GW,PT coal phase-out (country case study CS9); Man0EUvRE; moved from projects/genesysmod_scenariodata_man0euvre.gms (GAMS v4.1.0),22.09.2026,Nikita Moskalenko <nim@wip.tu-berlin.de>
+PT,CHP_Coal_Hardcoal,2035,0,,GW,PT coal phase-out (country case study CS9); Man0EUvRE; moved from projects/genesysmod_scenariodata_man0euvre.gms (GAMS v4.1.0),22.09.2026,Nikita Moskalenko <nim@wip.tu-berlin.de>
+PT,CHP_Coal_Hardcoal,2040,0,,GW,PT coal phase-out (country case study CS9); Man0EUvRE; moved from projects/genesysmod_scenariodata_man0euvre.gms (GAMS v4.1.0),22.09.2026,Nikita Moskalenko <nim@wip.tu-berlin.de>
+PT,CHP_Coal_Hardcoal,2045,0,,GW,PT coal phase-out (country case study CS9); Man0EUvRE; moved from projects/genesysmod_scenariodata_man0euvre.gms (GAMS v4.1.0),22.09.2026,Nikita Moskalenko <nim@wip.tu-berlin.de>
+PT,CHP_Coal_Hardcoal,2050,0,,GW,PT coal phase-out (country case study CS9); Man0EUvRE; moved from projects/genesysmod_scenariodata_man0euvre.gms (GAMS v4.1.0),22.09.2026,Nikita Moskalenko <nim@wip.tu-berlin.de>
+PT,CHP_Coal_Hardcoal,2055,0,,GW,PT coal phase-out (country case study CS9); Man0EUvRE; moved from projects/genesysmod_scenariodata_man0euvre.gms (GAMS v4.1.0),22.09.2026,Nikita Moskalenko <nim@wip.tu-berlin.de>
+PT,CHP_Coal_Hardcoal,2060,0,,GW,PT coal phase-out (country case study CS9); Man0EUvRE; moved from projects/genesysmod_scenariodata_man0euvre.gms (GAMS v4.1.0),22.09.2026,Nikita Moskalenko <nim@wip.tu-berlin.de>
+PT,CHP_Coal_Hardcoal_CCS,2025,0,,GW,PT coal phase-out (country case study CS9); Man0EUvRE; moved from projects/genesysmod_scenariodata_man0euvre.gms (GAMS v4.1.0),22.09.2026,Nikita Moskalenko <nim@wip.tu-berlin.de>
+PT,CHP_Coal_Hardcoal_CCS,2030,0,,GW,PT coal phase-out (country case study CS9); Man0EUvRE; moved from projects/genesysmod_scenariodata_man0euvre.gms (GAMS v4.1.0),22.09.2026,Nikita Moskalenko <nim@wip.tu-berlin.de>
+PT,CHP_Coal_Hardcoal_CCS,2035,0,,GW,PT coal phase-out (country case study CS9); Man0EUvRE; moved from projects/genesysmod_scenariodata_man0euvre.gms (GAMS v4.1.0),22.09.2026,Nikita Moskalenko <nim@wip.tu-berlin.de>
+PT,CHP_Coal_Hardcoal_CCS,2040,0,,GW,PT coal phase-out (country case study CS9); Man0EUvRE; moved from projects/genesysmod_scenariodata_man0euvre.gms (GAMS v4.1.0),22.09.2026,Nikita Moskalenko <nim@wip.tu-berlin.de>
+PT,CHP_Coal_Hardcoal_CCS,2045,0,,GW,PT coal phase-out (country case study CS9); Man0EUvRE; moved from projects/genesysmod_scenariodata_man0euvre.gms (GAMS v4.1.0),22.09.2026,Nikita Moskalenko <nim@wip.tu-berlin.de>
+PT,CHP_Coal_Hardcoal_CCS,2050,0,,GW,PT coal phase-out (country case study CS9); Man0EUvRE; moved from projects/genesysmod_scenariodata_man0euvre.gms (GAMS v4.1.0),22.09.2026,Nikita Moskalenko <nim@wip.tu-berlin.de>
+PT,CHP_Coal_Hardcoal_CCS,2055,0,,GW,PT coal phase-out (country case study CS9); Man0EUvRE; moved from projects/genesysmod_scenariodata_man0euvre.gms (GAMS v4.1.0),22.09.2026,Nikita Moskalenko <nim@wip.tu-berlin.de>
+PT,CHP_Coal_Hardcoal_CCS,2060,0,,GW,PT coal phase-out (country case study CS9); Man0EUvRE; moved from projects/genesysmod_scenariodata_man0euvre.gms (GAMS v4.1.0),22.09.2026,Nikita Moskalenko <nim@wip.tu-berlin.de>
+PT,CHP_Coal_Lignite,2025,0,,GW,PT coal phase-out (country case study CS9); Man0EUvRE; moved from projects/genesysmod_scenariodata_man0euvre.gms (GAMS v4.1.0),22.09.2026,Nikita Moskalenko <nim@wip.tu-berlin.de>
+PT,CHP_Coal_Lignite,2030,0,,GW,PT coal phase-out (country case study CS9); Man0EUvRE; moved from projects/genesysmod_scenariodata_man0euvre.gms (GAMS v4.1.0),22.09.2026,Nikita Moskalenko <nim@wip.tu-berlin.de>
+PT,CHP_Coal_Lignite,2035,0,,GW,PT coal phase-out (country case study CS9); Man0EUvRE; moved from projects/genesysmod_scenariodata_man0euvre.gms (GAMS v4.1.0),22.09.2026,Nikita Moskalenko <nim@wip.tu-berlin.de>
+PT,CHP_Coal_Lignite,2040,0,,GW,PT coal phase-out (country case study CS9); Man0EUvRE; moved from projects/genesysmod_scenariodata_man0euvre.gms (GAMS v4.1.0),22.09.2026,Nikita Moskalenko <nim@wip.tu-berlin.de>
+PT,CHP_Coal_Lignite,2045,0,,GW,PT coal phase-out (country case study CS9); Man0EUvRE; moved from projects/genesysmod_scenariodata_man0euvre.gms (GAMS v4.1.0),22.09.2026,Nikita Moskalenko <nim@wip.tu-berlin.de>
+PT,CHP_Coal_Lignite,2050,0,,GW,PT coal phase-out (country case study CS9); Man0EUvRE; moved from projects/genesysmod_scenariodata_man0euvre.gms (GAMS v4.1.0),22.09.2026,Nikita Moskalenko <nim@wip.tu-berlin.de>
+PT,CHP_Coal_Lignite,2055,0,,GW,PT coal phase-out (country case study CS9); Man0EUvRE; moved from projects/genesysmod_scenariodata_man0euvre.gms (GAMS v4.1.0),22.09.2026,Nikita Moskalenko <nim@wip.tu-berlin.de>
+PT,CHP_Coal_Lignite,2060,0,,GW,PT coal phase-out (country case study CS9); Man0EUvRE; moved from projects/genesysmod_scenariodata_man0euvre.gms (GAMS v4.1.0),22.09.2026,Nikita Moskalenko <nim@wip.tu-berlin.de>
+PT,CHP_Coal_Lignite_CCS,2025,0,,GW,PT coal phase-out (country case study CS9); Man0EUvRE; moved from projects/genesysmod_scenariodata_man0euvre.gms (GAMS v4.1.0),22.09.2026,Nikita Moskalenko <nim@wip.tu-berlin.de>
+PT,CHP_Coal_Lignite_CCS,2030,0,,GW,PT coal phase-out (country case study CS9); Man0EUvRE; moved from projects/genesysmod_scenariodata_man0euvre.gms (GAMS v4.1.0),22.09.2026,Nikita Moskalenko <nim@wip.tu-berlin.de>
+PT,CHP_Coal_Lignite_CCS,2035,0,,GW,PT coal phase-out (country case study CS9); Man0EUvRE; moved from projects/genesysmod_scenariodata_man0euvre.gms (GAMS v4.1.0),22.09.2026,Nikita Moskalenko <nim@wip.tu-berlin.de>
+PT,CHP_Coal_Lignite_CCS,2040,0,,GW,PT coal phase-out (country case study CS9); Man0EUvRE; moved from projects/genesysmod_scenariodata_man0euvre.gms (GAMS v4.1.0),22.09.2026,Nikita Moskalenko <nim@wip.tu-berlin.de>
+PT,CHP_Coal_Lignite_CCS,2045,0,,GW,PT coal phase-out (country case study CS9); Man0EUvRE; moved from projects/genesysmod_scenariodata_man0euvre.gms (GAMS v4.1.0),22.09.2026,Nikita Moskalenko <nim@wip.tu-berlin.de>
+PT,CHP_Coal_Lignite_CCS,2050,0,,GW,PT coal phase-out (country case study CS9); Man0EUvRE; moved from projects/genesysmod_scenariodata_man0euvre.gms (GAMS v4.1.0),22.09.2026,Nikita Moskalenko <nim@wip.tu-berlin.de>
+PT,CHP_Coal_Lignite_CCS,2055,0,,GW,PT coal phase-out (country case study CS9); Man0EUvRE; moved from projects/genesysmod_scenariodata_man0euvre.gms (GAMS v4.1.0),22.09.2026,Nikita Moskalenko <nim@wip.tu-berlin.de>
+PT,CHP_Coal_Lignite_CCS,2060,0,,GW,PT coal phase-out (country case study CS9); Man0EUvRE; moved from projects/genesysmod_scenariodata_man0euvre.gms (GAMS v4.1.0),22.09.2026,Nikita Moskalenko <nim@wip.tu-berlin.de>
 PT,FRT_Rail_Conv,2018,1.4802,,GW,Calibrated from model run - Assumption,17.02.2025,Konstantin Loffler <kl@wip.tu-berlin.de>
 PT,FRT_Rail_Conv,2025,1.36743,,GW,Calibrated from model run - Assumption,17.02.2025,Konstantin Loffler <kl@wip.tu-berlin.de>
 PT,FRT_Rail_Conv,2030,0.9868,,GW,Calibrated from model run - Assumption,17.02.2025,Konstantin Loffler <kl@wip.tu-berlin.de>
@@ -2510,6 +2542,86 @@ PT,FRT_Ship_Conv,2030,0,,GW,Calibrated from model run - Assumption,17.02.2025,Ko
 PT,FRT_Ship_Conv,2035,0,,GW,Calibrated from model run - Assumption,17.02.2025,Konstantin Loffler <kl@wip.tu-berlin.de>
 PT,FRT_Ship_Conv,2040,0,,GW,Calibrated from model run - Assumption,17.02.2025,Konstantin Loffler <kl@wip.tu-berlin.de>
 PT,FRT_Ship_Conv,2045,0,,GW,Calibrated from model run - Assumption,17.02.2025,Konstantin Loffler <kl@wip.tu-berlin.de>
+PT,HB_Hardcoal,2025,0,,GW,PT coal phase-out (country case study CS9); Man0EUvRE; moved from projects/genesysmod_scenariodata_man0euvre.gms (GAMS v4.1.0),22.09.2026,Nikita Moskalenko <nim@wip.tu-berlin.de>
+PT,HB_Hardcoal,2030,0,,GW,PT coal phase-out (country case study CS9); Man0EUvRE; moved from projects/genesysmod_scenariodata_man0euvre.gms (GAMS v4.1.0),22.09.2026,Nikita Moskalenko <nim@wip.tu-berlin.de>
+PT,HB_Hardcoal,2035,0,,GW,PT coal phase-out (country case study CS9); Man0EUvRE; moved from projects/genesysmod_scenariodata_man0euvre.gms (GAMS v4.1.0),22.09.2026,Nikita Moskalenko <nim@wip.tu-berlin.de>
+PT,HB_Hardcoal,2040,0,,GW,PT coal phase-out (country case study CS9); Man0EUvRE; moved from projects/genesysmod_scenariodata_man0euvre.gms (GAMS v4.1.0),22.09.2026,Nikita Moskalenko <nim@wip.tu-berlin.de>
+PT,HB_Hardcoal,2045,0,,GW,PT coal phase-out (country case study CS9); Man0EUvRE; moved from projects/genesysmod_scenariodata_man0euvre.gms (GAMS v4.1.0),22.09.2026,Nikita Moskalenko <nim@wip.tu-berlin.de>
+PT,HB_Hardcoal,2050,0,,GW,PT coal phase-out (country case study CS9); Man0EUvRE; moved from projects/genesysmod_scenariodata_man0euvre.gms (GAMS v4.1.0),22.09.2026,Nikita Moskalenko <nim@wip.tu-berlin.de>
+PT,HB_Hardcoal,2055,0,,GW,PT coal phase-out (country case study CS9); Man0EUvRE; moved from projects/genesysmod_scenariodata_man0euvre.gms (GAMS v4.1.0),22.09.2026,Nikita Moskalenko <nim@wip.tu-berlin.de>
+PT,HB_Hardcoal,2060,0,,GW,PT coal phase-out (country case study CS9); Man0EUvRE; moved from projects/genesysmod_scenariodata_man0euvre.gms (GAMS v4.1.0),22.09.2026,Nikita Moskalenko <nim@wip.tu-berlin.de>
+PT,HB_Lignite,2025,0,,GW,PT coal phase-out (country case study CS9); Man0EUvRE; moved from projects/genesysmod_scenariodata_man0euvre.gms (GAMS v4.1.0),22.09.2026,Nikita Moskalenko <nim@wip.tu-berlin.de>
+PT,HB_Lignite,2030,0,,GW,PT coal phase-out (country case study CS9); Man0EUvRE; moved from projects/genesysmod_scenariodata_man0euvre.gms (GAMS v4.1.0),22.09.2026,Nikita Moskalenko <nim@wip.tu-berlin.de>
+PT,HB_Lignite,2035,0,,GW,PT coal phase-out (country case study CS9); Man0EUvRE; moved from projects/genesysmod_scenariodata_man0euvre.gms (GAMS v4.1.0),22.09.2026,Nikita Moskalenko <nim@wip.tu-berlin.de>
+PT,HB_Lignite,2040,0,,GW,PT coal phase-out (country case study CS9); Man0EUvRE; moved from projects/genesysmod_scenariodata_man0euvre.gms (GAMS v4.1.0),22.09.2026,Nikita Moskalenko <nim@wip.tu-berlin.de>
+PT,HB_Lignite,2045,0,,GW,PT coal phase-out (country case study CS9); Man0EUvRE; moved from projects/genesysmod_scenariodata_man0euvre.gms (GAMS v4.1.0),22.09.2026,Nikita Moskalenko <nim@wip.tu-berlin.de>
+PT,HB_Lignite,2050,0,,GW,PT coal phase-out (country case study CS9); Man0EUvRE; moved from projects/genesysmod_scenariodata_man0euvre.gms (GAMS v4.1.0),22.09.2026,Nikita Moskalenko <nim@wip.tu-berlin.de>
+PT,HB_Lignite,2055,0,,GW,PT coal phase-out (country case study CS9); Man0EUvRE; moved from projects/genesysmod_scenariodata_man0euvre.gms (GAMS v4.1.0),22.09.2026,Nikita Moskalenko <nim@wip.tu-berlin.de>
+PT,HB_Lignite,2060,0,,GW,PT coal phase-out (country case study CS9); Man0EUvRE; moved from projects/genesysmod_scenariodata_man0euvre.gms (GAMS v4.1.0),22.09.2026,Nikita Moskalenko <nim@wip.tu-berlin.de>
+PT,HLI_Hardcoal,2025,0,,GW,PT coal phase-out (country case study CS9); Man0EUvRE; moved from projects/genesysmod_scenariodata_man0euvre.gms (GAMS v4.1.0),22.09.2026,Nikita Moskalenko <nim@wip.tu-berlin.de>
+PT,HLI_Hardcoal,2030,0,,GW,PT coal phase-out (country case study CS9); Man0EUvRE; moved from projects/genesysmod_scenariodata_man0euvre.gms (GAMS v4.1.0),22.09.2026,Nikita Moskalenko <nim@wip.tu-berlin.de>
+PT,HLI_Hardcoal,2035,0,,GW,PT coal phase-out (country case study CS9); Man0EUvRE; moved from projects/genesysmod_scenariodata_man0euvre.gms (GAMS v4.1.0),22.09.2026,Nikita Moskalenko <nim@wip.tu-berlin.de>
+PT,HLI_Hardcoal,2040,0,,GW,PT coal phase-out (country case study CS9); Man0EUvRE; moved from projects/genesysmod_scenariodata_man0euvre.gms (GAMS v4.1.0),22.09.2026,Nikita Moskalenko <nim@wip.tu-berlin.de>
+PT,HLI_Hardcoal,2045,0,,GW,PT coal phase-out (country case study CS9); Man0EUvRE; moved from projects/genesysmod_scenariodata_man0euvre.gms (GAMS v4.1.0),22.09.2026,Nikita Moskalenko <nim@wip.tu-berlin.de>
+PT,HLI_Hardcoal,2050,0,,GW,PT coal phase-out (country case study CS9); Man0EUvRE; moved from projects/genesysmod_scenariodata_man0euvre.gms (GAMS v4.1.0),22.09.2026,Nikita Moskalenko <nim@wip.tu-berlin.de>
+PT,HLI_Hardcoal,2055,0,,GW,PT coal phase-out (country case study CS9); Man0EUvRE; moved from projects/genesysmod_scenariodata_man0euvre.gms (GAMS v4.1.0),22.09.2026,Nikita Moskalenko <nim@wip.tu-berlin.de>
+PT,HLI_Hardcoal,2060,0,,GW,PT coal phase-out (country case study CS9); Man0EUvRE; moved from projects/genesysmod_scenariodata_man0euvre.gms (GAMS v4.1.0),22.09.2026,Nikita Moskalenko <nim@wip.tu-berlin.de>
+PT,HLI_Lignite,2025,0,,GW,PT coal phase-out (country case study CS9); Man0EUvRE; moved from projects/genesysmod_scenariodata_man0euvre.gms (GAMS v4.1.0),22.09.2026,Nikita Moskalenko <nim@wip.tu-berlin.de>
+PT,HLI_Lignite,2030,0,,GW,PT coal phase-out (country case study CS9); Man0EUvRE; moved from projects/genesysmod_scenariodata_man0euvre.gms (GAMS v4.1.0),22.09.2026,Nikita Moskalenko <nim@wip.tu-berlin.de>
+PT,HLI_Lignite,2035,0,,GW,PT coal phase-out (country case study CS9); Man0EUvRE; moved from projects/genesysmod_scenariodata_man0euvre.gms (GAMS v4.1.0),22.09.2026,Nikita Moskalenko <nim@wip.tu-berlin.de>
+PT,HLI_Lignite,2040,0,,GW,PT coal phase-out (country case study CS9); Man0EUvRE; moved from projects/genesysmod_scenariodata_man0euvre.gms (GAMS v4.1.0),22.09.2026,Nikita Moskalenko <nim@wip.tu-berlin.de>
+PT,HLI_Lignite,2045,0,,GW,PT coal phase-out (country case study CS9); Man0EUvRE; moved from projects/genesysmod_scenariodata_man0euvre.gms (GAMS v4.1.0),22.09.2026,Nikita Moskalenko <nim@wip.tu-berlin.de>
+PT,HLI_Lignite,2050,0,,GW,PT coal phase-out (country case study CS9); Man0EUvRE; moved from projects/genesysmod_scenariodata_man0euvre.gms (GAMS v4.1.0),22.09.2026,Nikita Moskalenko <nim@wip.tu-berlin.de>
+PT,HLI_Lignite,2055,0,,GW,PT coal phase-out (country case study CS9); Man0EUvRE; moved from projects/genesysmod_scenariodata_man0euvre.gms (GAMS v4.1.0),22.09.2026,Nikita Moskalenko <nim@wip.tu-berlin.de>
+PT,HLI_Lignite,2060,0,,GW,PT coal phase-out (country case study CS9); Man0EUvRE; moved from projects/genesysmod_scenariodata_man0euvre.gms (GAMS v4.1.0),22.09.2026,Nikita Moskalenko <nim@wip.tu-berlin.de>
+PT,HMHI_HardCoal,2025,0,,GW,PT coal phase-out (country case study CS9); Man0EUvRE; moved from projects/genesysmod_scenariodata_man0euvre.gms (GAMS v4.1.0),22.09.2026,Nikita Moskalenko <nim@wip.tu-berlin.de>
+PT,HMHI_HardCoal,2030,0,,GW,PT coal phase-out (country case study CS9); Man0EUvRE; moved from projects/genesysmod_scenariodata_man0euvre.gms (GAMS v4.1.0),22.09.2026,Nikita Moskalenko <nim@wip.tu-berlin.de>
+PT,HMHI_HardCoal,2035,0,,GW,PT coal phase-out (country case study CS9); Man0EUvRE; moved from projects/genesysmod_scenariodata_man0euvre.gms (GAMS v4.1.0),22.09.2026,Nikita Moskalenko <nim@wip.tu-berlin.de>
+PT,HMHI_HardCoal,2040,0,,GW,PT coal phase-out (country case study CS9); Man0EUvRE; moved from projects/genesysmod_scenariodata_man0euvre.gms (GAMS v4.1.0),22.09.2026,Nikita Moskalenko <nim@wip.tu-berlin.de>
+PT,HMHI_HardCoal,2045,0,,GW,PT coal phase-out (country case study CS9); Man0EUvRE; moved from projects/genesysmod_scenariodata_man0euvre.gms (GAMS v4.1.0),22.09.2026,Nikita Moskalenko <nim@wip.tu-berlin.de>
+PT,HMHI_HardCoal,2050,0,,GW,PT coal phase-out (country case study CS9); Man0EUvRE; moved from projects/genesysmod_scenariodata_man0euvre.gms (GAMS v4.1.0),22.09.2026,Nikita Moskalenko <nim@wip.tu-berlin.de>
+PT,HMHI_HardCoal,2055,0,,GW,PT coal phase-out (country case study CS9); Man0EUvRE; moved from projects/genesysmod_scenariodata_man0euvre.gms (GAMS v4.1.0),22.09.2026,Nikita Moskalenko <nim@wip.tu-berlin.de>
+PT,HMHI_HardCoal,2060,0,,GW,PT coal phase-out (country case study CS9); Man0EUvRE; moved from projects/genesysmod_scenariodata_man0euvre.gms (GAMS v4.1.0),22.09.2026,Nikita Moskalenko <nim@wip.tu-berlin.de>
+PT,HMHI_HardCoal_CCS,2025,0,,GW,PT coal phase-out (country case study CS9); Man0EUvRE; moved from projects/genesysmod_scenariodata_man0euvre.gms (GAMS v4.1.0),22.09.2026,Nikita Moskalenko <nim@wip.tu-berlin.de>
+PT,HMHI_HardCoal_CCS,2030,0,,GW,PT coal phase-out (country case study CS9); Man0EUvRE; moved from projects/genesysmod_scenariodata_man0euvre.gms (GAMS v4.1.0),22.09.2026,Nikita Moskalenko <nim@wip.tu-berlin.de>
+PT,HMHI_HardCoal_CCS,2035,0,,GW,PT coal phase-out (country case study CS9); Man0EUvRE; moved from projects/genesysmod_scenariodata_man0euvre.gms (GAMS v4.1.0),22.09.2026,Nikita Moskalenko <nim@wip.tu-berlin.de>
+PT,HMHI_HardCoal_CCS,2040,0,,GW,PT coal phase-out (country case study CS9); Man0EUvRE; moved from projects/genesysmod_scenariodata_man0euvre.gms (GAMS v4.1.0),22.09.2026,Nikita Moskalenko <nim@wip.tu-berlin.de>
+PT,HMHI_HardCoal_CCS,2045,0,,GW,PT coal phase-out (country case study CS9); Man0EUvRE; moved from projects/genesysmod_scenariodata_man0euvre.gms (GAMS v4.1.0),22.09.2026,Nikita Moskalenko <nim@wip.tu-berlin.de>
+PT,HMHI_HardCoal_CCS,2050,0,,GW,PT coal phase-out (country case study CS9); Man0EUvRE; moved from projects/genesysmod_scenariodata_man0euvre.gms (GAMS v4.1.0),22.09.2026,Nikita Moskalenko <nim@wip.tu-berlin.de>
+PT,HMHI_HardCoal_CCS,2055,0,,GW,PT coal phase-out (country case study CS9); Man0EUvRE; moved from projects/genesysmod_scenariodata_man0euvre.gms (GAMS v4.1.0),22.09.2026,Nikita Moskalenko <nim@wip.tu-berlin.de>
+PT,HMHI_HardCoal_CCS,2060,0,,GW,PT coal phase-out (country case study CS9); Man0EUvRE; moved from projects/genesysmod_scenariodata_man0euvre.gms (GAMS v4.1.0),22.09.2026,Nikita Moskalenko <nim@wip.tu-berlin.de>
+PT,P_Coal_Hardcoal,2025,0,,GW,PT coal phase-out (country case study CS9); Man0EUvRE; moved from projects/genesysmod_scenariodata_man0euvre.gms (GAMS v4.1.0),22.09.2026,Nikita Moskalenko <nim@wip.tu-berlin.de>
+PT,P_Coal_Hardcoal,2030,0,,GW,PT coal phase-out (country case study CS9); Man0EUvRE; moved from projects/genesysmod_scenariodata_man0euvre.gms (GAMS v4.1.0),22.09.2026,Nikita Moskalenko <nim@wip.tu-berlin.de>
+PT,P_Coal_Hardcoal,2035,0,,GW,PT coal phase-out (country case study CS9); Man0EUvRE; moved from projects/genesysmod_scenariodata_man0euvre.gms (GAMS v4.1.0),22.09.2026,Nikita Moskalenko <nim@wip.tu-berlin.de>
+PT,P_Coal_Hardcoal,2040,0,,GW,PT coal phase-out (country case study CS9); Man0EUvRE; moved from projects/genesysmod_scenariodata_man0euvre.gms (GAMS v4.1.0),22.09.2026,Nikita Moskalenko <nim@wip.tu-berlin.de>
+PT,P_Coal_Hardcoal,2045,0,,GW,PT coal phase-out (country case study CS9); Man0EUvRE; moved from projects/genesysmod_scenariodata_man0euvre.gms (GAMS v4.1.0),22.09.2026,Nikita Moskalenko <nim@wip.tu-berlin.de>
+PT,P_Coal_Hardcoal,2050,0,,GW,PT coal phase-out (country case study CS9); Man0EUvRE; moved from projects/genesysmod_scenariodata_man0euvre.gms (GAMS v4.1.0),22.09.2026,Nikita Moskalenko <nim@wip.tu-berlin.de>
+PT,P_Coal_Hardcoal,2055,0,,GW,PT coal phase-out (country case study CS9); Man0EUvRE; moved from projects/genesysmod_scenariodata_man0euvre.gms (GAMS v4.1.0),22.09.2026,Nikita Moskalenko <nim@wip.tu-berlin.de>
+PT,P_Coal_Hardcoal,2060,0,,GW,PT coal phase-out (country case study CS9); Man0EUvRE; moved from projects/genesysmod_scenariodata_man0euvre.gms (GAMS v4.1.0),22.09.2026,Nikita Moskalenko <nim@wip.tu-berlin.de>
+PT,P_Coal_Hardcoal_CCS,2025,0,,GW,PT coal phase-out (country case study CS9); Man0EUvRE; moved from projects/genesysmod_scenariodata_man0euvre.gms (GAMS v4.1.0),22.09.2026,Nikita Moskalenko <nim@wip.tu-berlin.de>
+PT,P_Coal_Hardcoal_CCS,2030,0,,GW,PT coal phase-out (country case study CS9); Man0EUvRE; moved from projects/genesysmod_scenariodata_man0euvre.gms (GAMS v4.1.0),22.09.2026,Nikita Moskalenko <nim@wip.tu-berlin.de>
+PT,P_Coal_Hardcoal_CCS,2035,0,,GW,PT coal phase-out (country case study CS9); Man0EUvRE; moved from projects/genesysmod_scenariodata_man0euvre.gms (GAMS v4.1.0),22.09.2026,Nikita Moskalenko <nim@wip.tu-berlin.de>
+PT,P_Coal_Hardcoal_CCS,2040,0,,GW,PT coal phase-out (country case study CS9); Man0EUvRE; moved from projects/genesysmod_scenariodata_man0euvre.gms (GAMS v4.1.0),22.09.2026,Nikita Moskalenko <nim@wip.tu-berlin.de>
+PT,P_Coal_Hardcoal_CCS,2045,0,,GW,PT coal phase-out (country case study CS9); Man0EUvRE; moved from projects/genesysmod_scenariodata_man0euvre.gms (GAMS v4.1.0),22.09.2026,Nikita Moskalenko <nim@wip.tu-berlin.de>
+PT,P_Coal_Hardcoal_CCS,2050,0,,GW,PT coal phase-out (country case study CS9); Man0EUvRE; moved from projects/genesysmod_scenariodata_man0euvre.gms (GAMS v4.1.0),22.09.2026,Nikita Moskalenko <nim@wip.tu-berlin.de>
+PT,P_Coal_Hardcoal_CCS,2055,0,,GW,PT coal phase-out (country case study CS9); Man0EUvRE; moved from projects/genesysmod_scenariodata_man0euvre.gms (GAMS v4.1.0),22.09.2026,Nikita Moskalenko <nim@wip.tu-berlin.de>
+PT,P_Coal_Hardcoal_CCS,2060,0,,GW,PT coal phase-out (country case study CS9); Man0EUvRE; moved from projects/genesysmod_scenariodata_man0euvre.gms (GAMS v4.1.0),22.09.2026,Nikita Moskalenko <nim@wip.tu-berlin.de>
+PT,P_Coal_Lignite,2025,0,,GW,PT coal phase-out (country case study CS9); Man0EUvRE; moved from projects/genesysmod_scenariodata_man0euvre.gms (GAMS v4.1.0),22.09.2026,Nikita Moskalenko <nim@wip.tu-berlin.de>
+PT,P_Coal_Lignite,2030,0,,GW,PT coal phase-out (country case study CS9); Man0EUvRE; moved from projects/genesysmod_scenariodata_man0euvre.gms (GAMS v4.1.0),22.09.2026,Nikita Moskalenko <nim@wip.tu-berlin.de>
+PT,P_Coal_Lignite,2035,0,,GW,PT coal phase-out (country case study CS9); Man0EUvRE; moved from projects/genesysmod_scenariodata_man0euvre.gms (GAMS v4.1.0),22.09.2026,Nikita Moskalenko <nim@wip.tu-berlin.de>
+PT,P_Coal_Lignite,2040,0,,GW,PT coal phase-out (country case study CS9); Man0EUvRE; moved from projects/genesysmod_scenariodata_man0euvre.gms (GAMS v4.1.0),22.09.2026,Nikita Moskalenko <nim@wip.tu-berlin.de>
+PT,P_Coal_Lignite,2045,0,,GW,PT coal phase-out (country case study CS9); Man0EUvRE; moved from projects/genesysmod_scenariodata_man0euvre.gms (GAMS v4.1.0),22.09.2026,Nikita Moskalenko <nim@wip.tu-berlin.de>
+PT,P_Coal_Lignite,2050,0,,GW,PT coal phase-out (country case study CS9); Man0EUvRE; moved from projects/genesysmod_scenariodata_man0euvre.gms (GAMS v4.1.0),22.09.2026,Nikita Moskalenko <nim@wip.tu-berlin.de>
+PT,P_Coal_Lignite,2055,0,,GW,PT coal phase-out (country case study CS9); Man0EUvRE; moved from projects/genesysmod_scenariodata_man0euvre.gms (GAMS v4.1.0),22.09.2026,Nikita Moskalenko <nim@wip.tu-berlin.de>
+PT,P_Coal_Lignite,2060,0,,GW,PT coal phase-out (country case study CS9); Man0EUvRE; moved from projects/genesysmod_scenariodata_man0euvre.gms (GAMS v4.1.0),22.09.2026,Nikita Moskalenko <nim@wip.tu-berlin.de>
+PT,P_Coal_Lignite_CCS,2025,0,,GW,PT coal phase-out (country case study CS9); Man0EUvRE; moved from projects/genesysmod_scenariodata_man0euvre.gms (GAMS v4.1.0),22.09.2026,Nikita Moskalenko <nim@wip.tu-berlin.de>
+PT,P_Coal_Lignite_CCS,2030,0,,GW,PT coal phase-out (country case study CS9); Man0EUvRE; moved from projects/genesysmod_scenariodata_man0euvre.gms (GAMS v4.1.0),22.09.2026,Nikita Moskalenko <nim@wip.tu-berlin.de>
+PT,P_Coal_Lignite_CCS,2035,0,,GW,PT coal phase-out (country case study CS9); Man0EUvRE; moved from projects/genesysmod_scenariodata_man0euvre.gms (GAMS v4.1.0),22.09.2026,Nikita Moskalenko <nim@wip.tu-berlin.de>
+PT,P_Coal_Lignite_CCS,2040,0,,GW,PT coal phase-out (country case study CS9); Man0EUvRE; moved from projects/genesysmod_scenariodata_man0euvre.gms (GAMS v4.1.0),22.09.2026,Nikita Moskalenko <nim@wip.tu-berlin.de>
+PT,P_Coal_Lignite_CCS,2045,0,,GW,PT coal phase-out (country case study CS9); Man0EUvRE; moved from projects/genesysmod_scenariodata_man0euvre.gms (GAMS v4.1.0),22.09.2026,Nikita Moskalenko <nim@wip.tu-berlin.de>
+PT,P_Coal_Lignite_CCS,2050,0,,GW,PT coal phase-out (country case study CS9); Man0EUvRE; moved from projects/genesysmod_scenariodata_man0euvre.gms (GAMS v4.1.0),22.09.2026,Nikita Moskalenko <nim@wip.tu-berlin.de>
+PT,P_Coal_Lignite_CCS,2055,0,,GW,PT coal phase-out (country case study CS9); Man0EUvRE; moved from projects/genesysmod_scenariodata_man0euvre.gms (GAMS v4.1.0),22.09.2026,Nikita Moskalenko <nim@wip.tu-berlin.de>
+PT,P_Coal_Lignite_CCS,2060,0,,GW,PT coal phase-out (country case study CS9); Man0EUvRE; moved from projects/genesysmod_scenariodata_man0euvre.gms (GAMS v4.1.0),22.09.2026,Nikita Moskalenko <nim@wip.tu-berlin.de>
 PT,PSNG_Air_Bio,2018,0,,GW,Calibrated from model run - Assumption,17.02.2025,Konstantin Loffler <kl@wip.tu-berlin.de>
 PT,PSNG_Air_Bio,2025,0,,GW,Calibrated from model run - Assumption,17.02.2025,Konstantin Loffler <kl@wip.tu-berlin.de>
 PT,PSNG_Air_Bio,2030,0,,GW,Calibrated from model run - Assumption,17.02.2025,Konstantin Loffler <kl@wip.tu-berlin.de>
@@ -2564,6 +2676,14 @@ PT,PSNG_Road_PHEV,2030,0,,GW,Calibrated from model run - Assumption,17.02.2025,K
 PT,PSNG_Road_PHEV,2035,0,,GW,Calibrated from model run - Assumption,17.02.2025,Konstantin Loffler <kl@wip.tu-berlin.de>
 PT,PSNG_Road_PHEV,2040,0,,GW,Calibrated from model run - Assumption,17.02.2025,Konstantin Loffler <kl@wip.tu-berlin.de>
 PT,PSNG_Road_PHEV,2045,0,,GW,Calibrated from model run - Assumption,17.02.2025,Konstantin Loffler <kl@wip.tu-berlin.de>
+PT,Z_Import_Hardcoal,2025,0,,GW,PT coal phase-out (country case study CS9); Man0EUvRE; moved from projects/genesysmod_scenariodata_man0euvre.gms (GAMS v4.1.0),22.09.2026,Nikita Moskalenko <nim@wip.tu-berlin.de>
+PT,Z_Import_Hardcoal,2030,0,,GW,PT coal phase-out (country case study CS9); Man0EUvRE; moved from projects/genesysmod_scenariodata_man0euvre.gms (GAMS v4.1.0),22.09.2026,Nikita Moskalenko <nim@wip.tu-berlin.de>
+PT,Z_Import_Hardcoal,2035,0,,GW,PT coal phase-out (country case study CS9); Man0EUvRE; moved from projects/genesysmod_scenariodata_man0euvre.gms (GAMS v4.1.0),22.09.2026,Nikita Moskalenko <nim@wip.tu-berlin.de>
+PT,Z_Import_Hardcoal,2040,0,,GW,PT coal phase-out (country case study CS9); Man0EUvRE; moved from projects/genesysmod_scenariodata_man0euvre.gms (GAMS v4.1.0),22.09.2026,Nikita Moskalenko <nim@wip.tu-berlin.de>
+PT,Z_Import_Hardcoal,2045,0,,GW,PT coal phase-out (country case study CS9); Man0EUvRE; moved from projects/genesysmod_scenariodata_man0euvre.gms (GAMS v4.1.0),22.09.2026,Nikita Moskalenko <nim@wip.tu-berlin.de>
+PT,Z_Import_Hardcoal,2050,0,,GW,PT coal phase-out (country case study CS9); Man0EUvRE; moved from projects/genesysmod_scenariodata_man0euvre.gms (GAMS v4.1.0),22.09.2026,Nikita Moskalenko <nim@wip.tu-berlin.de>
+PT,Z_Import_Hardcoal,2055,0,,GW,PT coal phase-out (country case study CS9); Man0EUvRE; moved from projects/genesysmod_scenariodata_man0euvre.gms (GAMS v4.1.0),22.09.2026,Nikita Moskalenko <nim@wip.tu-berlin.de>
+PT,Z_Import_Hardcoal,2060,0,,GW,PT coal phase-out (country case study CS9); Man0EUvRE; moved from projects/genesysmod_scenariodata_man0euvre.gms (GAMS v4.1.0),22.09.2026,Nikita Moskalenko <nim@wip.tu-berlin.de>
 RO,FRT_Rail_Conv,2018,7.14297,,GW,Calibrated from model run - Assumption,17.02.2025,Konstantin Loffler <kl@wip.tu-berlin.de>
 RO,FRT_Rail_Conv,2025,6.59874,,GW,Calibrated from model run - Assumption,17.02.2025,Konstantin Loffler <kl@wip.tu-berlin.de>
 RO,FRT_Rail_Conv,2030,4.76198,,GW,Calibrated from model run - Assumption,17.02.2025,Konstantin Loffler <kl@wip.tu-berlin.de>

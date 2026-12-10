@@ -1,4 +1,34 @@
 Region,Technology,Fuel,Mode_of_operation,Year,Value,,Unit,Source,Updated at,Updated by
+AT,CHP_WasteToEnergy,Power,1,All,0,,PJ,CHP_WasteToEnergy without mode-1 output; moved from genesysmod_scenariodata_europe.gms (GAMS v4.1.0),30.07.2025,Nikita Moskalenko <nim@wip.tu-berlin.de>
+BE,CHP_WasteToEnergy,Power,1,All,0,,PJ,CHP_WasteToEnergy without mode-1 output; moved from genesysmod_scenariodata_europe.gms (GAMS v4.1.0),30.07.2025,Nikita Moskalenko <nim@wip.tu-berlin.de>
+BG,CHP_WasteToEnergy,Power,1,All,0,,PJ,CHP_WasteToEnergy without mode-1 output; moved from genesysmod_scenariodata_europe.gms (GAMS v4.1.0),30.07.2025,Nikita Moskalenko <nim@wip.tu-berlin.de>
+CH,CHP_WasteToEnergy,Power,1,All,0,,PJ,CHP_WasteToEnergy without mode-1 output; moved from genesysmod_scenariodata_europe.gms (GAMS v4.1.0),30.07.2025,Nikita Moskalenko <nim@wip.tu-berlin.de>
+CZ,CHP_WasteToEnergy,Power,1,All,0,,PJ,CHP_WasteToEnergy without mode-1 output; moved from genesysmod_scenariodata_europe.gms (GAMS v4.1.0),30.07.2025,Nikita Moskalenko <nim@wip.tu-berlin.de>
+DE,CHP_WasteToEnergy,Power,1,All,0,,PJ,CHP_WasteToEnergy without mode-1 output; moved from genesysmod_scenariodata_europe.gms (GAMS v4.1.0),30.07.2025,Nikita Moskalenko <nim@wip.tu-berlin.de>
+DK,CHP_WasteToEnergy,Power,1,All,0,,PJ,CHP_WasteToEnergy without mode-1 output; moved from genesysmod_scenariodata_europe.gms (GAMS v4.1.0),30.07.2025,Nikita Moskalenko <nim@wip.tu-berlin.de>
+EE,CHP_WasteToEnergy,Power,1,All,0,,PJ,CHP_WasteToEnergy without mode-1 output; moved from genesysmod_scenariodata_europe.gms (GAMS v4.1.0),30.07.2025,Nikita Moskalenko <nim@wip.tu-berlin.de>
+ES,CHP_WasteToEnergy,Power,1,All,0,,PJ,CHP_WasteToEnergy without mode-1 output; moved from genesysmod_scenariodata_europe.gms (GAMS v4.1.0),30.07.2025,Nikita Moskalenko <nim@wip.tu-berlin.de>
+FI,CHP_WasteToEnergy,Power,1,All,0,,PJ,CHP_WasteToEnergy without mode-1 output; moved from genesysmod_scenariodata_europe.gms (GAMS v4.1.0),30.07.2025,Nikita Moskalenko <nim@wip.tu-berlin.de>
+FR,CHP_WasteToEnergy,Power,1,All,0,,PJ,CHP_WasteToEnergy without mode-1 output; moved from genesysmod_scenariodata_europe.gms (GAMS v4.1.0),30.07.2025,Nikita Moskalenko <nim@wip.tu-berlin.de>
+GR,CHP_WasteToEnergy,Power,1,All,0,,PJ,CHP_WasteToEnergy without mode-1 output; moved from genesysmod_scenariodata_europe.gms (GAMS v4.1.0),30.07.2025,Nikita Moskalenko <nim@wip.tu-berlin.de>
+HR,CHP_WasteToEnergy,Power,1,All,0,,PJ,CHP_WasteToEnergy without mode-1 output; moved from genesysmod_scenariodata_europe.gms (GAMS v4.1.0),30.07.2025,Nikita Moskalenko <nim@wip.tu-berlin.de>
+HU,CHP_WasteToEnergy,Power,1,All,0,,PJ,CHP_WasteToEnergy without mode-1 output; moved from genesysmod_scenariodata_europe.gms (GAMS v4.1.0),30.07.2025,Nikita Moskalenko <nim@wip.tu-berlin.de>
+IE,CHP_WasteToEnergy,Power,1,All,0,,PJ,CHP_WasteToEnergy without mode-1 output; moved from genesysmod_scenariodata_europe.gms (GAMS v4.1.0),30.07.2025,Nikita Moskalenko <nim@wip.tu-berlin.de>
+IT,CHP_WasteToEnergy,Power,1,All,0,,PJ,CHP_WasteToEnergy without mode-1 output; moved from genesysmod_scenariodata_europe.gms (GAMS v4.1.0),30.07.2025,Nikita Moskalenko <nim@wip.tu-berlin.de>
+LT,CHP_WasteToEnergy,Power,1,All,0,,PJ,CHP_WasteToEnergy without mode-1 output; moved from genesysmod_scenariodata_europe.gms (GAMS v4.1.0),30.07.2025,Nikita Moskalenko <nim@wip.tu-berlin.de>
+LU,CHP_WasteToEnergy,Power,1,All,0,,PJ,CHP_WasteToEnergy without mode-1 output; moved from genesysmod_scenariodata_europe.gms (GAMS v4.1.0),30.07.2025,Nikita Moskalenko <nim@wip.tu-berlin.de>
+LV,CHP_WasteToEnergy,Power,1,All,0,,PJ,CHP_WasteToEnergy without mode-1 output; moved from genesysmod_scenariodata_europe.gms (GAMS v4.1.0),30.07.2025,Nikita Moskalenko <nim@wip.tu-berlin.de>
+NL,CHP_WasteToEnergy,Power,1,All,0,,PJ,CHP_WasteToEnergy without mode-1 output; moved from genesysmod_scenariodata_europe.gms (GAMS v4.1.0),30.07.2025,Nikita Moskalenko <nim@wip.tu-berlin.de>
+NO,CHP_WasteToEnergy,Power,1,All,0,,PJ,CHP_WasteToEnergy without mode-1 output; moved from genesysmod_scenariodata_europe.gms (GAMS v4.1.0),30.07.2025,Nikita Moskalenko <nim@wip.tu-berlin.de>
+NONEU_Balkan,CHP_WasteToEnergy,Power,1,All,0,,PJ,CHP_WasteToEnergy without mode-1 output; moved from genesysmod_scenariodata_europe.gms (GAMS v4.1.0),30.07.2025,Nikita Moskalenko <nim@wip.tu-berlin.de>
+PL,CHP_WasteToEnergy,Power,1,All,0,,PJ,CHP_WasteToEnergy without mode-1 output; moved from genesysmod_scenariodata_europe.gms (GAMS v4.1.0),30.07.2025,Nikita Moskalenko <nim@wip.tu-berlin.de>
+PT,CHP_WasteToEnergy,Power,1,All,0,,PJ,CHP_WasteToEnergy without mode-1 output; moved from genesysmod_scenariodata_europe.gms (GAMS v4.1.0),30.07.2025,Nikita Moskalenko <nim@wip.tu-berlin.de>
+RO,CHP_WasteToEnergy,Power,1,All,0,,PJ,CHP_WasteToEnergy without mode-1 output; moved from genesysmod_scenariodata_europe.gms (GAMS v4.1.0),30.07.2025,Nikita Moskalenko <nim@wip.tu-berlin.de>
+SE,CHP_WasteToEnergy,Power,1,All,0,,PJ,CHP_WasteToEnergy without mode-1 output; moved from genesysmod_scenariodata_europe.gms (GAMS v4.1.0),30.07.2025,Nikita Moskalenko <nim@wip.tu-berlin.de>
+SI,CHP_WasteToEnergy,Power,1,All,0,,PJ,CHP_WasteToEnergy without mode-1 output; moved from genesysmod_scenariodata_europe.gms (GAMS v4.1.0),30.07.2025,Nikita Moskalenko <nim@wip.tu-berlin.de>
+SK,CHP_WasteToEnergy,Power,1,All,0,,PJ,CHP_WasteToEnergy without mode-1 output; moved from genesysmod_scenariodata_europe.gms (GAMS v4.1.0),30.07.2025,Nikita Moskalenko <nim@wip.tu-berlin.de>
+TR,CHP_WasteToEnergy,Power,1,All,0,,PJ,CHP_WasteToEnergy without mode-1 output; moved from genesysmod_scenariodata_europe.gms (GAMS v4.1.0),30.07.2025,Nikita Moskalenko <nim@wip.tu-berlin.de>
+UK,CHP_WasteToEnergy,Power,1,All,0,,PJ,CHP_WasteToEnergy without mode-1 output; moved from genesysmod_scenariodata_europe.gms (GAMS v4.1.0),30.07.2025,Nikita Moskalenko <nim@wip.tu-berlin.de>
 World,A_Air,Air,1,All,1,,Unit,irrelevant - no efficiency for air,06.08.2024,Nikita Moskalenko <nim@wip.tu-berlin.de>
 World,A_Rooftop_Commercial,Area_Rooftop_Commercial,1,All,1,,Unit,irrelevant - no efficiency for areas,06.08.2024,Nikita Moskalenko <nim@wip.tu-berlin.de>
 World,A_Rooftop_Residential,Area_Rooftop_Residential,1,All,1,,Unit,irrelevant - no efficiency for areas,06.08.2024,Nikita Moskalenko <nim@wip.tu-berlin.de>
